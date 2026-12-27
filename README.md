@@ -4,7 +4,7 @@
 
 <p align="center"><i>The latest version of my personal website.</i></p>
 
-<p align="center"><a href="https://shadot-riyad.github.io/Riyad_v5.2/"><b>🔗 Open the live site</b></a></p>
+<p align="center"><a href="https://shadot-riyad.github.io/"><b>🔗 Open the live site</b></a></p>
 
 ## ✨ What You Will Find
 
