@@ -1,20 +1,27 @@
-# 💼 SQA Portfolio v5.2 by Riyad
+<p align="center"><img src="banner.svg" alt="SQA Portfolio v5.2" width="100%"></p>
 
-> My latest portfolio website.
+<p align="center">
+My latest portfolio: projects, experience and skills in one place.
+</p>
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square)
+<p align="center"><a href="https://shadot-riyad.github.io/Riyad_v5.2/"><img src="https://img.shields.io/badge/🔗%20Visit%20Live%20Site-0D9488?style=flat-square" alt="🔗%20Visit%20Live%20Site" height="28"></a></p>
 
-| 📌 Info | Details |
-|---|---|
-| Author | Shadot Hossan Riyad |
+## ✨ Inside
 
-## 🔗 Live Demo
-[Open the site](https://shadot-riyad.github.io/Riyad_v5.2/)
+🧪 SQA projects and demos<br>
+💼 Experience, training and education<br>
+📬 Contact and suggestion form
+
+## 🛠️ Built With
+
+HTML  ·  CSS  ·  JavaScript
 
 ---
 
-## 👤 Author
-**Shadot Hossan Riyad**
-Support & QA Engineer · Dhaka, Bangladesh
+<h3 align="center">🤝 Let’s Connect</h3>
 
-🌐 [Portfolio](https://shadot-riyad.github.io/Riyad_v5.2/) · 💻 [GitHub](https://github.com/shadot-Riyad)
+<p align="center">
+  <a href="https://www.linkedin.com/in/shadot-riyad7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="28"></a>&nbsp;
+  <a href="https://www.facebook.com/Shadot.Riyad"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" height="28"></a>&nbsp;
+  <a href="https://shadot-riyad.github.io/Riyad_v5.2/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" height="28"></a>
+</p>
