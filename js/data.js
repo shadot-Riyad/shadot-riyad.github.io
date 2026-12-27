@@ -85,8 +85,8 @@ const D={
     {e:"🌦️",t:"Weather App",d:"Live weather by city",u:"https://shadot-riyad.github.io/Weather/"},
     {e:"🎂",t:"Age Calculator",d:"Exact age from date of birth",u:"https://shadot-riyad.github.io/Age-calculator/"},
     {e:"🕒",t:"Digital Clock",d:"Simple live digital clock",u:"https://shadot-riyad.github.io/Digital-Clock/"},
-    {e:"💼",t:"My Other Portfolio",d:"Another portfolio I built earlier",u:"https://shadot-riyad.github.io/Portfolio-Riyad/index.html"},
-    {e:"🧪",t:"SQA Portfolio (Earlier)",d:"Earlier version of my SQA portfolio",u:"https://shadot-riyad.github.io/SQA_riyad/"}
+    {e:"💼",t:"My Other Portfolio",d:"Another portfolio I built earlier",u:"https://shadot-riyad.github.io/Portfolio-Riyad_Official/index.html"},
+   // {e:"🧪",t:"SQA Portfolio (Earlier)",d:"Earlier version of my SQA portfolio",u:"https://shadot-riyad.github.io/SQA_riyad/"}
   ],
   certs:[
     {t:"ISTQB Foundation Level",o:"ISTQB",d:"2025",img:"",link:""},
