@@ -1,27 +1,29 @@
-<p align="center"><img src="banner.svg" alt="SQA Portfolio v5.2" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="banner" width="100%"></p>
 
-<p align="center">
-My latest portfolio: projects, experience and skills in one place.
-</p>
+<h1 align="center">💼 My Portfolio, Version 5.2</h1>
 
-<p align="center"><a href="https://shadot-riyad.github.io/Riyad_v5.2/"><img src="https://img.shields.io/badge/🔗%20Visit%20Live%20Site-0D9488?style=flat-square" alt="🔗%20Visit%20Live%20Site" height="28"></a></p>
+<p align="center"><i>The latest version of my personal website.</i></p>
 
-## ✨ Inside
+<p align="center"><a href="https://shadot-riyad.github.io/Riyad_v5.2/"><b>🔗 Open the live site</b></a></p>
 
-🧪 SQA projects and demos<br>
+## ✨ What You Will Find
+
+🧪 My SQA projects, with screenshots<br>
 💼 Experience, training and education<br>
-📬 Contact and suggestion form
+📬 A form for sending me suggestions
 
 ## 🛠️ Built With
 
-HTML  ·  CSS  ·  JavaScript
+HTML, CSS and JavaScript. Most of the content lives in `js/data.js`, so I can update the site without touching the page logic.
 
 ---
 
 <h3 align="center">🤝 Let’s Connect</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shadot-riyad7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="28"></a>&nbsp;
-  <a href="https://www.facebook.com/Shadot.Riyad"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" height="28"></a>&nbsp;
-  <a href="https://shadot-riyad.github.io/Riyad_v5.2/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" height="28"></a>
+  <a href="https://www.linkedin.com/in/shadot-riyad7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNzVoNFYyMUgzek05LjUgOS43NWgzLjgzdjEuNTRoLjA1Yy41My0xIDEuODQtMi4wNiAzLjc5LTIuMDYgNC4wNSAwIDQuOCAyLjY3IDQuOCA2LjEzVjIxaC00di01YzAtMS4xOS0uMDItMi43Mi0xLjY2LTIuNzItMS42NiAwLTEuOTEgMS4zLTEuOTEgMi42M1YyMWgtNHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/Shadot.Riyad"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://shadot-riyad.github.io/Riyad_v5.2/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
+
+<p align="center"><sub>Shadot Hossan Riyad</sub></p>
